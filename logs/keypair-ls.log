@@ -1,0 +1,5 @@
+total 8
+drwx------ 1 root nogroup  144 Nov 30 01:25 .
+drwxrws--- 1 root nogroup 4482 Nov 30 01:31 ..
+-rw------- 1 root root     225 Nov 30 01:25 https_make.fun.json
+-rw------- 1 root root     225 Nov 30 01:23 https_make.fun.replaced-2026-11-30T01-25-32-965Z.json
